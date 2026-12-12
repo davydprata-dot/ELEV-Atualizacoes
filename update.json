@@ -1,8 +1,8 @@
 {
   "published": false,
-  "versionCode": 108,
-  "versionName": "3.2.4",
-  "apkUrl": "",
-  "sha256": "24f8fe39a88430675cf60d21adc5255bc7bfe700bbeb3cfc6815fd7c75c6559a",
-  "releaseNotes": "Atualizacao de seguranca, Firebase App Check e integracao com ELEV Cloud 1.6.0."
+  "versionCode": 109,
+  "versionName": "3.2.5",
+  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.2.5.apk",
+  "sha256": "889914100ea088bcf247d1ec30adae5e7623d382fd56c66292de42e782cd4f6c",
+  "releaseNotes": "Novo sistema de atualizações privadas, melhorias de segurança e remoção do campo de configuração manual da URL."
 }
