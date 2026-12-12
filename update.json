@@ -1,8 +1,8 @@
 {
   "published": false,
-  "versionCode": 105,
-  "versionName": "3.2.1",
+  "versionCode": 106,
+  "versionName": "3.2.2",
   "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "Central de atualizações OTA do ELEV."
+  "sha256": "9f39fcd5e9ba6e894db68164e923edf3fb35e5caa78b848ccc6b3c08b1dbf91a",
+  "releaseNotes": "Primeiro teste de atualização OTA do ELEV."
 }
