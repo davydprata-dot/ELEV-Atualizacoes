@@ -1,8 +1,8 @@
 {
   "published": true,
-  "versionCode": 109,
-  "versionName": "3.2.5",
-  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.2.5.apk",
-  "sha256": "889914100ea088bcf247d1ec30adae5e7623d382fd56c66292de42e782cd4f6c",
-  "releaseNotes": "Novo sistema de atualizações privadas, melhorias de segurança e remoção do campo de configuração manual da URL."
+  "versionCode": 112,
+  "versionName": "3.4.1",
+  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.4.1.apk",
+  "sha256": "e7b48770c89cb15616cbdcb223bd2dc0bed97cf697f8cacad455af19b75fefcc",
+  "releaseNotes": "Melhorias na pronúncia das vogais em inglês.\nAjustes no reconhecimento de voz.\nMelhorias na conversação com inteligência artificial.\nAjustes no acesso administrativo ao ELEV Control."
 }
