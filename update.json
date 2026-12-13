@@ -1,8 +1,8 @@
 {
   "published": true,
-  "versionCode": 112,
-  "versionName": "3.4.1",
-  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.4.1.apk",
-  "sha256": "e7b48770c89cb15616cbdcb223bd2dc0bed97cf697f8cacad455af19b75fefcc",
-  "releaseNotes": "Melhorias na pronúncia das vogais em inglês.\nAjustes no reconhecimento de voz.\nMelhorias na conversação com inteligência artificial.\nAjustes no acesso administrativo ao ELEV Control."
+  "versionCode": 113,
+  "versionName": "3.4.2",
+  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.4.2.apk",
+  "sha256": "8e0b911cef6b724be8521ee56b6571064209352f8ec5796a6f0f24dcb9e9f46a",
+  "releaseNotes": "**ELEV 3.4.2 — Melhorias na experiência de aprendizagem**\n\n• Reconhecimento de voz mais tolerante e inteligente.\n• Melhorias na pronúncia das vogais em inglês.\n• Redução de rejeições indevidas de respostas corretas.\n• Conversação mais natural, com menos saudações repetitivas.\n• Ajustes na naturalidade das vozes dos professores.\n• Melhorias na experiência de aprendizagem infantil e adulta.\n• Preservação dos perfis, configurações e progresso dos alunos.\n\nContinue aprendendo inglês com o ELEV!"
 }
