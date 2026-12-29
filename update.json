@@ -1,8 +1,8 @@
 {
   "published": true,
-  "versionCode": 121,
-  "versionName": "3.5.2",
-  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.5.2.apk",
-  "sha256": "de34e1db651fa9d4c040be141d51363854d1f343abd31073d25feb44b7ce0a27",
-  "releaseNotes": "ELEV 3.5.2 - Control & Analytics\n\n- Novo menu Voz do Professor.\n- Seis personalidades dos professores.\n- Configurações de voz online e offline.\n- Melhorias no ELEV Control e Analytics.\n- Diagnóstico de erros do servidor.\n- Melhorias nos indicadores pedagógicos.\n- Preservação das atualizações OTA.\n- Correções gerais de interface."
+  "versionCode": 124,
+  "versionName": "3.6.0",
+  "apkUrl": "https://elev-cloud-server.davydprata.workers.dev/updates/ELEV-3.6.0.apk",
+  "sha256": "07c10f8eb76643aa49cddae217766f50a3bd4293951771cf42811a93e218b18f",
+  "releaseNotes": "* Atualizações\n- Integração com o novo Prata Publisher.\n- Canais oficial e de testes.\n\n* Modo desenvolvedor\n- Ativação oculta.\n- Acesso por código de testes.\n- Retorno ao canal oficial.\n\n* Distribuição\n- Versão Release."
 }
